@@ -123,3 +123,4 @@ No. Wow Control focuses on pitch modulation only, so it does not add hiss, harmo
 Goodhertz Wow Control is a product of Goodhertz, Inc. Windows and VST3 are trademarks of their respective owners. This page provides usage guidance only and is not affiliated with or endorsed by Goodhertz.
 
 <!-- m:ed3f0df60a -->
+
